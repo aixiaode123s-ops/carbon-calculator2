@@ -17,7 +17,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 
 # 页面配置
 st.set_page_config(
-    page_title="企业碳排放计算器 - 专业版",
+    page_title="企业碳排放核算Tool - 樱桃和苹果",
     page_icon="🌱",
     layout="wide"
 )
