@@ -86,7 +86,7 @@ with st.sidebar:
                 st.rerun()
 
 # 主界面
-st.markdown('<p class="main-header">🌱 企业碳排放计算器 - 专业版</p>', unsafe_allow_html=True)
+st.markdown('<p class="main-header">🌱 企业碳排放核算Tool - 樱桃和苹果</p>', unsafe_allow_html=True)
 st.markdown('<p class="sub-header">基于 GHG Protocol 和 IPCC 2006 标准</p>', unsafe_allow_html=True)
 
 # 创建模板
@@ -380,7 +380,7 @@ if st.session_state.calculation_done and st.session_state.matched_data is not No
 st.markdown("---")
 st.markdown("""
 <div style='text-align: center; color: #666; padding: 2rem;'>
-    <p>🌱 企业碳排放计算器 - 专业版 v2.0</p>
+    <p>🌱 企业碳排放核算Tool - 樱桃和苹果</p>
     <p>基于 GHG Protocol 和 IPCC 2006 标准</p>
 </div>
 """, unsafe_allow_html=True)
